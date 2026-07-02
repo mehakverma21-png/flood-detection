@@ -1,0 +1,10 @@
+rasterio
+numpy
+opencv-python
+scikit-learn
+pandas
+matplotlib
+folium
+flask
+joblib
+gunicorn
